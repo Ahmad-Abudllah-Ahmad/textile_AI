@@ -4,7 +4,7 @@
   "private": true,
   "description": "TEX//STACK textile operations demo with Mill Knowledge Copilot",
   "scripts": {
-    "dev": "node initiate && node server.js",
-    "build": "node initiate && node scripts/vercel-static-build.mjs"
+    "dev": "node init && node initiate && node server.js",
+    "build": "node init && node initiate && node scripts/vercel-static-build.mjs"
   }
 }
